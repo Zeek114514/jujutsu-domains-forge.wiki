@@ -1,0 +1,14 @@
+## 咒术领域 · v1.0.0
+
+- [首页](Home)
+- [安装与快速开始](Installation)
+- [无量空处](Unlimited-Void)
+- [伏魔御厨子](Malevolent-Shrine)
+- [指令、对峙与配置](Commands-and-Configuration)
+- [开发与构建](Development)
+- [常见问题与验证](Troubleshooting-and-Validation)
+- [作者与素材](Credits-and-Licenses)
+
+---
+
+[下载正式版](https://github.com/Zeek114514/jujutsu-domains-forge/releases/latest) · [源码](https://github.com/Zeek114514/jujutsu-domains-forge) · [反馈](https://github.com/Zeek114514/jujutsu-domains-forge/issues)

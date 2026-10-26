@@ -1,0 +1,35 @@
+# 作者、素材与许可
+
+## 作者与项目性质
+
+项目作者 / 维护者：[Zeek114514](https://github.com/Zeek114514)。这是 Minecraft Java 的非官方同人模组，与 Minecraft、Mojang、Microsoft 或《咒术回战》权利方不存在官方关联。
+
+## 代码许可
+
+项目代码及自行实现的渲染、模型几何和玩法逻辑采用根目录 [MIT 许可](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/LICENSE)。该许可不自动覆盖第三方作品、角色、台词或录音。
+
+## 音频来源
+
+| 类型 | 仓库记录 |
+| --- | --- |
+| 五条领域展开台词 | 来自 Soundboards.gg 的公开音频 |
+| 宿傩展开台词 | 来自 Myinstants 的公开候选片段；不宣称与此前参考文件完全相同 |
+| 刀风、命中 | 来自 Myinstants 用户上传片段并作混音加工 |
+| Freesound 基础录音 | greyfeather、Merrick079、hedonfire，相关录音按记录适用 CC0-1.0 |
+
+角色台词和部分相关音效**未确认通用再分发许可证**，不能称为 MIT、CC0 或作者原创。公开下载、收录和混音不等于获得新的授权。
+
+CC0 声明只适用于对应录音及不混入角色片段的派生资源，不适用于整包全部音频。
+
+## 工具与依赖
+
+Minecraft、Forge 和 Gradle 受各自许可及条款约束，不因为本项目代码采用 MIT 而改变。仓库通过开发依赖获取 Minecraft / Forge，不包含游戏本体或完整 Forge 发行版。
+
+完整链接、处理记录和权利说明：
+
+- [第三方素材说明](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/THIRD_PARTY_NOTICES.md)
+- [角色台词来源](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/requested_voice/README.md)
+- [斩击音效来源](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/requested_slashes/README.md)
+- [Freesound 来源](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/third_party_audio/README.md)
+
+如对素材使用有疑问，请通过仓库 Issues 联系维护者。
