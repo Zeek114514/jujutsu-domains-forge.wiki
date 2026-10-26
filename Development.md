@@ -24,7 +24,7 @@ Linux / macOS：
 ./gradlew --no-daemon build
 ```
 
-输出为 `build/libs/unlimited-void-1.20.1-1.0.0.jar`。开发客户端可运行 `./gradlew runClient`；普通构建不会自动启动游戏。
+输出为 `build/libs/unlimited-void-1.20.1-1.1.0-preview.6.jar`。开发客户端可运行 `./gradlew runClient`；普通构建不会自动启动游戏。
 
 ## 代码地图
 
@@ -41,12 +41,14 @@ Java 源码位于 `src/main/java/dev/unlimitedvoid`。
 | `network/DomainNetwork` | 客户端请求与服务端状态同步 |
 | `client` | 结界、天空、镜面、神龛渲染与音频 |
 | `mixin` | 碰撞与原场景渲染相关接入 |
+| `FugaTimeline`、`server/FugaService` | 火矢时序、冷却与已加载路径命中判定 |
+| `client/FugaClient`、`FugaRenderer`、`ClientFugaAudio` | HUD、聚火/爆燃渲染、台词及两类空间音效 |
 
 服务端负责玩法判定，客户端表现不能替代服务端结果。渲染修改也不意味着需要生成新的领域维度。
 
 ## 自动检查
 
-`build` 的检查链包含 `validateGround`，执行 15 项无窗口寻地几何检查。它使用构造的碰撞盒，没有创建 Minecraft 客户端、服务器或实际世界。
+`build` 的检查链包含 `validateFuga` 与 `validateGround`，执行 49 项灶·开时序/范围检查和 15 项无窗口寻地几何检查。它使用构造的碰撞盒，没有创建 Minecraft 客户端、服务器或实际世界。
 
 GitHub Actions 使用 Java 17 构建，并提供 JAR 构建产物。CI 通过代表编译、打包及相应检查成功，不等于光影、多人或视觉验收通过。
 

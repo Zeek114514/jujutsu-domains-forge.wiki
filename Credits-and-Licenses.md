@@ -14,6 +14,7 @@
 | --- | --- |
 | 五条领域展开台词 | 来自 Soundboards.gg 的公开音频 |
 | 宿傩展开台词 | 来自 Myinstants 的公开候选片段；不宣称与此前参考文件完全相同 |
+| 灶·开台词、射出与爆燃声 | 用户选择的 Soundboards.gg / Isuk 源录音，按游戏阶段拆分，哈希与处理见 `requested_voice/fuga_manifest.json` |
 | 刀风、命中 | 来自 Myinstants 用户上传片段并作混音加工 |
 | Freesound 基础录音 | greyfeather、Merrick079、hedonfire，相关录音按记录适用 CC0-1.0 |
 
