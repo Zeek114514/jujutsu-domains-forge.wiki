@@ -55,3 +55,16 @@ U 控制本人直接施展的领域，`/domain clear` 针对自己生成的演�
 每个御厨子每 tick 最多检查 4096 个候选，默认最多破坏 96 块。只访问已加载区域，不生成新区块、不破坏不可破坏方块、不移除液体、不生成掉落物，并通过 Forge 破坏事件。
 
 完整无量空处内部暂停地形斩击，外部仍按预算处理；外壳退场后失去庇护。领地保护模组是否完整兼容仍需具体测试。
+
+## 灶·开1.1.0配置
+
+`config/unlimitedvoid-common.toml`新增：
+
+```toml
+fugaCombatEnabled = true
+fugaDamageRadius = 16.0
+fugaBaseDamage = 32.0
+fugaDustDamage = 80.0
+```
+
+关闭fugaCombatEnabled可保留演出而关闭新的火矢伤害。原有shrineTerrainDamage仍独立且默认false。
