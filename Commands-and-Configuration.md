@@ -70,3 +70,7 @@ fugaDustDamage = 480.0
 关闭fugaCombatEnabled可保留演出而关闭新的火矢伤害。原有shrineTerrainDamage仍独立且默认false。
 
 未修改的旧默认16/32/80组合自动迁移为200/240/480；其他自定义组合保留。
+
+## 苍、赫、虚式·茈
+
+Z施放苍（按住蓄力）、X施放赫、C施放茈，K重置这些术式冷却。独立配置`limitlessTerrainDamage = false`控制茈的方块破坏；`/domain terrain`仍只控制御厨子。详见[术式指南](Limitless)。

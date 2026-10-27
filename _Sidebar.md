@@ -5,6 +5,7 @@
 - [无量空处](Unlimited-Void)
 - [伏魔御厨子](Malevolent-Shrine)
 - [灶·开](Fuga)
+- [苍、赫、虚式·茈](Limitless)
 - [指令、对峙与配置](Commands-and-Configuration)
 - [开发与构建](Development)
 - [常见问题与验证](Troubleshooting-and-Validation)

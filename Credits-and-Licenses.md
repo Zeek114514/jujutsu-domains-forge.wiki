@@ -34,3 +34,5 @@ Minecraft、Forge 和 Gradle 受各自许可及条款约束，不因为本项目
 - [Freesound 来源](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/third_party_audio/README.md)
 
 如对素材使用有疑问，请通过仓库 Issues 联系维护者。
+
+1.3.0的苍、赫、茈四个声音和光晕纹理由仓库程序自行合成，没有增加第三方录音；采用项目MIT许可。既有角色台词的第三方权利边界保持独立。
