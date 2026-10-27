@@ -37,3 +37,7 @@
 ## 空中苍赫无法融合
 
 仅同一施术者的两种相反术式在空中实际碰撞才会融合。瞄准暂留的能量球；单独赫约32格停留，但在弹道前方存在可命中的苍时会继续飞行。墙壁、未加载区域、超过约8秒停留时间都会影响组合。无下限通道协议2需要客户端与服务端同版。自爆茈默认有5%施术者反噬，可将`purpleDetonationBacklash`设为0关闭。详见[1.5.0验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PURPLE_DETONATION_VALIDATION.md)。
+
+## 1.5.1灶·开粒子
+
+默认启用，无需JVM参数。若仍显示旧网格效果，检查mods中是否只保留一个当前JAR并重启游戏。粒子设置和视距影响密度及可见范围。250项规则、21项普通客户端战斗检查、指定光影下纹理/管线/取消清理通过；没有把本轮单客户端验证视为多人并发或全硬件性能保证。见[粒子验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/FUGA_PARTICLES_VALIDATION.md)。
