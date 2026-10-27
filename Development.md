@@ -6,7 +6,7 @@
 .\gradlew.bat --no-daemon build
 ```
 
-产物为`build/libs/unlimited-void-1.20.1-1.4.1.jar`。构建会运行49项时序、97项战斗/渲染/结印规则和15项寻地检查，共161项，不启动游戏。`runClient`供手动开发使用。
+产物为`build/libs/unlimited-void-1.20.1-1.5.0.jar`。构建会运行49项时序、97项战斗/渲染/结印规则和15项寻地检查，以及89项空中融合碰撞/时序/伤害检查，共250项，不启动游戏。`runClient`供手动开发使用。
 
 显式实机测试使用`-PvisualTest=true jar`构建专用测试包，再运行`tools/run_fuga_qa.py`，见[QA工具说明](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/tools/visualTest/README.md)。它使用独立身份、新目录和全新存档；普通包不含测试入口。不能把测试包当正式模组发布。
 
@@ -23,3 +23,5 @@ Z施放苍（可按住蓄力）、X施放赫、C施放虚式·茈，K同时重�
 [1.4.0球体、折射与遮挡验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_ORBS_VALIDATION.md)。
 
 1.4.1斩痕采集使用`--suite slashes --mode plain`或`--mode shader`，属于画面采集；不是完整战斗回归。见[斩击验证与光影背景限制](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SHRINE_SLASH_VALIDATION.md)。
+
+空中自爆茈套件使用`--suite combo --mode plain|network|shader`；旧术式回归仍用`--suite limitless`。1.5.0网络主机24项/远端3项、指定光影25项、旧术式普通实机37项通过，见[实际验证和限制](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PURPLE_DETONATION_VALIDATION.md)。
