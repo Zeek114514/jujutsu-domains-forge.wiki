@@ -56,15 +56,17 @@ U 控制本人直接施展的领域，`/domain clear` 针对自己生成的演�
 
 完整无量空处内部暂停地形斩击，外部仍按预算处理；外壳退场后失去庇护。领地保护模组是否完整兼容仍需具体测试。
 
-## 灶·开1.1.0配置
+## 灶·开1.2.0配置
 
 `config/unlimitedvoid-common.toml`新增：
 
 ```toml
 fugaCombatEnabled = true
-fugaDamageRadius = 16.0
-fugaBaseDamage = 32.0
-fugaDustDamage = 80.0
+fugaDamageRadius = 200.0
+fugaBaseDamage = 240.0
+fugaDustDamage = 480.0
 ```
 
 关闭fugaCombatEnabled可保留演出而关闭新的火矢伤害。原有shrineTerrainDamage仍独立且默认false。
+
+未修改的旧默认16/32/80组合自动迁移为200/240/480；其他自定义组合保留。
