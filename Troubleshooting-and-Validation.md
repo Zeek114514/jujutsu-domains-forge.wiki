@@ -6,7 +6,7 @@
 
 ## 双方连不上或按键不一致
 
-客户端和服务端都使用1.4.0。本版协议13不同于旧预览版。按键在原有分类中可以修改；H施放、O只重置冷却，不打断当前施放。
+客户端和服务端都使用1.4.1。本版协议13不同于旧预览版。按键在原有分类中可以修改；H施放、O只重置冷却，不打断当前施放。
 
 ## 神龛、镜面和复杂地形
 
@@ -29,3 +29,7 @@
 [1.3.0苍、赫、茈验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_VALIDATION.md)：双客户端、伤害与运动、地形开关、取消清理和指定真实光影管线。
 
 1.4.0的苍、赫与茈在世界光影最终合成后绘制，修复Oculus下球体被覆盖的问题，并保存世界深度做遮挡。逐球折射与GPU性能受分辨率和屏幕覆盖面积影响。见[1.4.0球体验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_ORBS_VALIDATION.md)。
+
+## 1.4.1御厨子斩击与光影限制
+
+解和捌加入白色尖刃、红黑裂口、短暂闪现与目标附近交叉斩痕。普通画面符合确认预览。Oculus1.8.0 / Embeddium0.3.31 / Complementary Reimagined5.2.2下斩痕和神龛可见，但血红天空与镜面地面覆盖未正常显示，不能算完整领域背景兼容通过。161项规则检查与实际采集范围见[1.4.1验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SHRINE_SLASH_VALIDATION.md)。

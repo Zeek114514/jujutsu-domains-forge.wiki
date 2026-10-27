@@ -1,10 +1,10 @@
 # 咒术领域 · Jujutsu Domains
 
-**Zeek114514 的个人 Minecraft Java 模组作品。当前正式版 v1.4.0。**
+**Zeek114514 的个人 Minecraft Java 模组作品。当前正式版 v1.4.1。**
 
 包含无量空处、开放式伏魔御厨子、领域对峙、灶·开，以及苍、赫与虚式·茈。新术式提供吸引、斥力击飞和苍赫融合演出，继续使用原版方块手臂。1.4.0重做球体、流动能量、苍赫融合、茈的星点闪电与背景折射；保留此前出招语音。
 
-[下载1.4.0](https://github.com/Zeek114514/jujutsu-domains-forge/releases/tag/v1.4.0) · [项目源码](https://github.com/Zeek114514/jujutsu-domains-forge) · [开发进度](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PROGRESS.md) · [1.4.0特效验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_ORBS_VALIDATION.md)
+[下载1.4.1](https://github.com/Zeek114514/jujutsu-domains-forge/releases/tag/v1.4.1) · [项目源码](https://github.com/Zeek114514/jujutsu-domains-forge) · [开发进度](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PROGRESS.md) · [1.4.0特效验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_ORBS_VALIDATION.md)
 
 ## 快速入口
 
@@ -24,8 +24,10 @@ U展开/解除领域，J切换，K重置领域熔断与新术式冷却；H施放
 
 Minecraft Java1.20.1、Forge47.4.10+、Java17。升级时同时替换客户端与服务端；本版协议13与旧预览版不同。
 
-![苍赫融合](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/limitless-fusion-1.4.png)
+![解与捌斩击](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/shrine-slashes-1.4.1.png)
 
 1.4.0在普通画面和指定光影组合下检查球体、融合、折射和遮挡，并通过完整术式战斗与声音生命周期检查。双客户端验证沿用1.3.1记录，本轮未重跑联网。
 
 [1.3.1音频来源与处理](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/requested_limitless/README.md) · [音频验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_AUDIO_VALIDATION.md)。
+
+1.4.1合入确认的解与捌斩痕：白色尖刃、红黑裂口、掠动和交叉闪现。普通画面符合确认预览，指定光影可显示斩痕与神龛，但血红天空/镜面覆盖存在限制。见[本版斩击验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SHRINE_SLASH_VALIDATION.md)。灶·开粒子继续保留为独立本地试作，本版没有引入。

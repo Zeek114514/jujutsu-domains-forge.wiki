@@ -6,7 +6,7 @@
 .\gradlew.bat --no-daemon build
 ```
 
-产物为`build/libs/unlimited-void-1.20.1-1.4.0.jar`。构建会运行49项时序、97项战斗/渲染/结印规则和15项寻地检查，共161项，不启动游戏。`runClient`供手动开发使用。
+产物为`build/libs/unlimited-void-1.20.1-1.4.1.jar`。构建会运行49项时序、97项战斗/渲染/结印规则和15项寻地检查，共161项，不启动游戏。`runClient`供手动开发使用。
 
 显式实机测试使用`-PvisualTest=true jar`构建专用测试包，再运行`tools/run_fuga_qa.py`，见[QA工具说明](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/tools/visualTest/README.md)。它使用独立身份、新目录和全新存档；普通包不含测试入口。不能把测试包当正式模组发布。
 
@@ -21,3 +21,5 @@ Z施放苍（可按住蓄力）、X施放赫、C施放虚式·茈，K同时重�
 新术式验证使用测试启动器的`--suite limitless --mode network`或`--suite limitless --mode shader`。1.4.0球体由着色器实时生成；该旧生成器的合成音效不会替代1.3.1导入的角色音频。
 
 [1.4.0球体、折射与遮挡验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_ORBS_VALIDATION.md)。
+
+1.4.1斩痕采集使用`--suite slashes --mode plain`或`--mode shader`，属于画面采集；不是完整战斗回归。见[斩击验证与光影背景限制](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SHRINE_SLASH_VALIDATION.md)。
