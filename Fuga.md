@@ -1,4 +1,4 @@
-# 灶·开 · v1.2.0
+# 灶·开 · v1.2.1
 
 按 **H** 聚火、拉弓、吟唱并射出火矢，按 **O** 重置独立冷却。冷却10秒，按键可以修改。约1.5秒满弦、2.7秒射出，方向在发射时由服务端确定，最远64格，优先命中路径上的方块或可攻击生物。
 
@@ -47,3 +47,5 @@ shrineTerrainDamage = false
 ## 验证
 
 1.2.0新增范围伤害与结印的独立实例验证，见[本版记录](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/DOMAIN_SEALS_VALIDATION.md)。以下为1.1.0已有验证：双客户端本机TCP联网测试、光影实际启用检查、复杂地形取样和并发演出/实体预算测试。完整记录见 [1.1.0验证记录](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/FUGA_COMBAT_VALIDATION.md)。测试组合不能代表所有光影和整合包；音频人工耳听逐帧校准没有作为已完成事项。
+
+1.2.1领域结印改用原版方块手臂，见[修正与验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/VANILLA_SEALS_VALIDATION.md)。

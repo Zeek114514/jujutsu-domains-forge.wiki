@@ -6,7 +6,7 @@
 
 ## 双方连不上或按键不一致
 
-客户端和服务端都使用1.2.0。本版协议13不同于旧预览版。按键在原有分类中可以修改；H施放、O只重置冷却，不打断当前施放。
+客户端和服务端都使用1.2.1。本版协议13不同于旧预览版。按键在原有分类中可以修改；H施放、O只重置冷却，不打断当前施放。
 
 ## 神龛、镜面和复杂地形
 
@@ -23,3 +23,5 @@
 历史记录：[v1.0.0发布验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/VALIDATION.md)、[旧预览验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/FUGA_VALIDATION.md)。
 
 [1.2.0范围伤害、配置迁移与结印验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/DOMAIN_SEALS_VALIDATION.md)。
+
+[1.2.1原版方块手臂结印验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/VANILLA_SEALS_VALIDATION.md)。
