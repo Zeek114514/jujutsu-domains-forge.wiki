@@ -36,3 +36,5 @@ Minecraft、Forge 和 Gradle 受各自许可及条款约束，不因为本项目
 如对素材使用有疑问，请通过仓库 Issues 联系维护者。
 
 1.3.0的苍、赫、茈四个声音和光晕纹理由仓库程序自行合成，没有增加第三方录音；采用项目MIT许可。既有角色台词的第三方权利边界保持独立。
+
+1.3.1已将新术式合成声音替换为网上用户上传的角色片段；茈所有声音采用用户指定音源。它们不是MIT或CC0音频，来源与剪辑见[新记录](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/requested_limitless/README.md)。原合成生成器与光晕纹理仍为MIT资产。

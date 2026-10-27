@@ -1,10 +1,10 @@
 # 咒术领域 · Jujutsu Domains
 
-**Zeek114514 的个人 Minecraft Java 模组作品。当前正式版 v1.3.0。**
+**Zeek114514 的个人 Minecraft Java 模组作品。当前正式版 v1.3.1。**
 
-包含无量空处、开放式伏魔御厨子、领域对峙、灶·开，以及1.3.0新增的苍、赫与虚式·茈。新术式提供吸引、斥力击飞和苍赫融合演出，继续使用原版方块手臂。
+包含无量空处、开放式伏魔御厨子、领域对峙、灶·开，以及苍、赫与虚式·茈。新术式提供吸引、斥力击飞和苍赫融合演出，继续使用原版方块手臂。1.3.1替换为网上搜集的出招语音和分阶段音效，茈使用用户指定片段。
 
-[下载1.3.0](https://github.com/Zeek114514/jujutsu-domains-forge/releases/tag/v1.3.0) · [项目源码](https://github.com/Zeek114514/jujutsu-domains-forge) · [开发进度](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PROGRESS.md) · [1.3.0验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_VALIDATION.md)
+[下载1.3.1](https://github.com/Zeek114514/jujutsu-domains-forge/releases/tag/v1.3.1) · [项目源码](https://github.com/Zeek114514/jujutsu-domains-forge) · [开发进度](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PROGRESS.md) · [1.3.1音频验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_AUDIO_VALIDATION.md)
 
 ## 快速入口
 
@@ -24,6 +24,8 @@ U展开/解除领域，J切换，K重置领域熔断与新术式冷却；H施放
 
 Minecraft Java1.20.1、Forge47.4.10+、Java17。升级时同时替换客户端与服务端；本版协议13与旧预览版不同。
 
-![苍赫融合](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/shrine-block-seal-1.3.0.png)
+![苍赫融合](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/shrine-block-seal-1.3.1.png)
 
-1.3.0通过161项既有规则检查、双客户端苍/茈同步、三种术式战斗、默认/可选地形破坏及指定光影组合验证。范围与限制见本版验证记录。
+1.3.1本轮验证音频解码、双客户端分阶段声音、去重与取消清理。1.3.0的战斗及指定光影组合记录另行保留。
+
+[1.3.1音频来源与处理](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/requested_limitless/README.md) · [音频验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_AUDIO_VALIDATION.md)。
