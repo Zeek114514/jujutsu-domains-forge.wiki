@@ -38,3 +38,7 @@ Minecraft、Forge 和 Gradle 受各自许可及条款约束，不因为本项目
 1.3.0的苍、赫、茈四个声音和光晕纹理由仓库程序自行合成，没有增加第三方录音；采用项目MIT许可。既有角色台词的第三方权利边界保持独立。
 
 1.3.1已将新术式合成声音替换为网上用户上传的角色片段；茈所有声音采用用户指定音源。它们不是MIT或CC0音频，来源与剪辑见[新记录](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/requested_limitless/README.md)。原合成生成器与光晕纹理仍为MIT资产。
+
+## 1.10.0新增素材
+
+六张玩家皮肤由项目所有者提供，源文件与哈希保存在[supplied-skins.json](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/supplied-skins.json)，来源作者及通用再分发许可未核验，不声明为原创或MIT资源。魔虚罗方块模型、UV材质、影池和程序合成轮盘短音为本项目制作。完整边界见[第三方说明](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/THIRD_PARTY_NOTICES.md)。

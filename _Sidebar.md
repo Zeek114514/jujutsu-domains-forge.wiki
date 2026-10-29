@@ -4,6 +4,8 @@
 - [安装与快速开始](Installation)
 - [无量空处](Unlimited-Void)
 - [伏魔御厨子](Malevolent-Shrine)
+- [角色、变身与战斗](NPCs)
+- [魔虚罗与适应](Mahoraga)
 - [灶·开](Fuga)
 - [苍、赫、虚式·茈](Limitless)
 - [指令、对峙与配置](Commands-and-Configuration)

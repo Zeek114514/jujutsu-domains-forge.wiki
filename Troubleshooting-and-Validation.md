@@ -1,3 +1,7 @@
+## 1.10.0当前验证
+
+魔虚罗模型与战斗在真实光影管线通过，创造栏/角色通过，构建667项规则检查通过。多人、完整存档重开和大规模性能未重新验收。详情见[验证记录](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/MAHORAGA_VALIDATION.md)和[宿傩平衡](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/NPC_BALANCE_VALIDATION.md)。
+
 # 常见问题与验证
 
 ## 火海很大，为什么远处目标没有受伤？

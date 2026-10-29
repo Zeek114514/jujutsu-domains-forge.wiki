@@ -6,7 +6,7 @@
 .\gradlew.bat --no-daemon build
 ```
 
-产物为`build/libs/unlimited-void-1.20.1-1.5.1.jar`。构建会运行49项时序、97项战斗/渲染/结印规则和15项寻地检查，以及89项空中融合碰撞/时序/伤害检查，共250项，不启动游戏。`runClient`供手动开发使用。
+产物为`build/libs/unlimited-void-1.20.1-1.10.0.jar`。构建会运行49项时序、97项战斗/渲染/结印规则和15项寻地检查，以及89项空中融合碰撞/时序/伤害检查，再加NPC266项和魔虚罗151项，共667项，不启动游戏。`runClient`供手动开发使用。
 
 显式实机测试使用`-PvisualTest=true jar`构建专用测试包，再运行`tools/run_fuga_qa.py`，见[QA工具说明](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/tools/visualTest/README.md)。它使用独立身份、新目录和全新存档；普通包不含测试入口。不能把测试包当正式模组发布。
 
@@ -27,3 +27,5 @@ Z施放苍（可按住蓄力）、X施放赫、C施放虚式·茈，K同时重�
 空中自爆茈套件使用`--suite combo --mode plain|network|shader`；旧术式回归仍用`--suite limitless`。1.5.0网络主机24项/远端3项、指定光影25项、旧术式普通实机37项通过，见[实际验证和限制](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PURPLE_DETONATION_VALIDATION.md)。
 
 1.5.1：`--suite particles --mode plain|shader`采集粒子，检查纹理、存活上限与取消清理；shader断言真实Iris管线。普通客户端战斗套件21项通过，本轮没有重测多人并发/长期性能。见[粒子验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/FUGA_PARTICLES_VALIDATION.md)。
+
+1.10.0新增`mahoraga`模型及`mahoragacombat`战斗套件；`npcdomains`检查领域，`sukunabalance`检查宿傩修复。见[当前验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/MAHORAGA_VALIDATION.md)。这些独立实机与规则检查不代表本版远程多人或大规模性能验收。
