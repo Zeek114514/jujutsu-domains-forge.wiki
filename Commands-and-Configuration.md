@@ -74,3 +74,13 @@ fugaDustDamage = 480.0
 ## 苍、赫、虚式·茈
 
 Z施放苍（按住蓄力）、X施放赫、C施放茈，K重置这些术式冷却。独立配置`limitlessTerrainDamage = false`控制茈的方块破坏；`/domain terrain`仍只控制御厨子。详见[术式指南](Limitless)。
+
+## NPC濒死变身（1.10.6）
+
+`config/unlimitedvoid-common.toml`：
+
+```toml
+npcNearDeathTransformationChance = 0.5
+```
+
+高专五条→觉醒五条、惠皮宿傩→原身宿傩在首次濒死时按该概率判定，每名角色一生一次。失败结果也保存；改概率、再次受伤或读档不会重抽已经失败的判定。0关闭这两种濒死变身，1让尚未判定的NPC必定成功。物品主动变身不受此参数影响。详细机制见[角色](NPCs)。

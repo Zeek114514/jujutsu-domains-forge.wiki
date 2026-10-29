@@ -1,3 +1,7 @@
+## 1.10.6当前验证
+
+正常构建1671项规则检查通过；真实光影客户端逐招检查四次命中时刻、渲染肘膝/转腰、实际腾空/落地，19项通过。本轮未重测远程多人、完整退出重开存档、长期或极大体型性能。见[当前记录](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/MAHORAGA_ATTACK_ANIMATION_VALIDATION.md)。下文各版本记录反映其当时范围。
+
 ## 1.10.0当前验证
 
 魔虚罗模型与战斗在真实光影管线通过，创造栏/角色通过，构建667项规则检查通过。多人、完整存档重开和大规模性能未重新验收。详情见[验证记录](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/MAHORAGA_VALIDATION.md)和[宿傩平衡](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/NPC_BALANCE_VALIDATION.md)。
