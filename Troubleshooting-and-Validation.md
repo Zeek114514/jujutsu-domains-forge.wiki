@@ -1,4 +1,8 @@
-## 1.10.6当前验证
+## 1.10.7当前验证
+
+新增和平照片角色：1671项规则检查通过，独立原版渲染客户端11项检查通过，涵盖真实生成蛋、创造栏、血量、持久性、NBT、客户端同步和高清贴图。未重测远程多人或该角色的光影组合。[记录与截图](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SUN_DOG_VALIDATION.md)。
+
+## 1.10.6验证
 
 正常构建1671项规则检查通过；真实光影客户端逐招检查四次命中时刻、渲染肘膝/转腰、实际腾空/落地，19项通过。本轮未重测远程多人、完整退出重开存档、长期或极大体型性能。见[当前记录](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/MAHORAGA_ATTACK_ANIMATION_VALIDATION.md)。下文各版本记录反映其当时范围。
 

@@ -6,7 +6,7 @@
 .\gradlew.bat --no-daemon build
 ```
 
-产物为`build/libs/unlimited-void-1.20.1-1.10.6.jar`。当前构建运行1671项规则检查，不启动游戏。显式实机测试与这些规则检查分开记录。
+产物为`build/libs/unlimited-void-1.20.1-1.10.7.jar`。当前构建运行1671项规则检查，不启动游戏。显式实机测试与这些规则检查分开记录。
 
 显式实机测试使用`-PvisualTest=true jar`构建专用测试包，再运行`tools/run_fuga_qa.py`，见[QA工具说明](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/tools/visualTest/README.md)。它使用独立身份、新目录和全新存档；普通包不含测试入口。不能把测试包当正式模组发布。
 
@@ -31,3 +31,5 @@ Z施放苍（可按住蓄力）、X施放赫、C施放虚式·茈，K同时重�
 1.10.0新增`mahoraga`模型及`mahoragacombat`战斗套件；`npcdomains`检查领域，`sukunabalance`检查宿傩修复。见[当前验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/MAHORAGA_VALIDATION.md)。这些独立实机与规则检查不代表本版远程多人或大规模性能验收。
 
 1.10.6新增`--suite mahoragaanim --mode plain|shader`，对真实目标逐招启动四种攻击并采集实机画面；检查真实伤害时刻、渲染肘膝/转腰、实际腾空和落地。[本轮验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/MAHORAGA_ATTACK_ANIMATION_VALIDATION.md)。
+
+1.10.7新增 `--suite sundog --mode plain`，检查真实刷怪蛋生成、专属栏、名称、血量、NBT、客户端同步与1024高清资源；11项实机通过。正常构建仍为1671项规则检查。
