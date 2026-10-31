@@ -1,10 +1,10 @@
 # 咒术领域 · Jujutsu Domains
 
-**Zeek114514 的个人 Minecraft Java 模组作品。当前正式版 v1.10.7。**
+**Zeek114514 的个人 Minecraft Java 模组作品。当前正式版 v1.11.0。**
 
 包含无量空处、开放式伏魔御厨子、领域对峙、灶·开，以及苍、赫与虚式·茈。新术式提供吸引、斥力击飞和苍赫融合演出，继续使用原版方块手臂。1.4.0重做球体、流动能量、苍赫融合、茈的星点闪电与背景折射；保留此前出招语音。
 
-[下载1.10.7](https://github.com/Zeek114514/jujutsu-domains-forge/releases/tag/v1.10.7) · [项目源码](https://github.com/Zeek114514/jujutsu-domains-forge) · [开发进度](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PROGRESS.md) · [1.4.0特效验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_ORBS_VALIDATION.md)
+[下载1.11.0](https://github.com/Zeek114514/jujutsu-domains-forge/releases/tag/v1.11.0) · [项目源码](https://github.com/Zeek114514/jujutsu-domains-forge) · [开发进度](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/PROGRESS.md) · [1.4.0特效验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/LIMITLESS_ORBS_VALIDATION.md)
 
 1.10.0新增六种角色的变身/战斗AI、无下限防御、反转术式、NPC领域对抗与宿傩修复，以及拥有独立模型、影池召唤和逐步适应的魔虚罗。创造栏包含七种生成蛋与眼罩、手指，共九项。
 
@@ -32,7 +32,7 @@
 
 U展开/解除领域，J切换，K重置领域熔断与新术式冷却；H施放灶·开，O重置它的独立冷却。Z施放苍、X施放赫、C施放茈；Z可按住蓄力。按键可修改。普通火矢默认200格伤害半径；自己的御厨子粉尘满后可消耗并强化为领域范围引爆。地形破坏仍默认关闭。
 
-Minecraft Java1.20.1、Forge47.4.10+、Java17。升级时同时替换客户端与服务端；本版领域协议14、无下限协议7，客户端和服务端均需1.10.7。
+Minecraft Java1.20.1、Forge47.4.10+、Java17。升级时同时替换客户端与服务端；本版领域协议14、无下限协议8，客户端和服务端均需1.11.0。
 
 ![空中自爆茈冲击波](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/purple-detonation-wave-1.5.png)
 
@@ -51,3 +51,11 @@ Minecraft Java1.20.1、Forge47.4.10+、Java17。升级时同时替换客户端�
 1.10.7新增【无辜的孙狗】：100生命、高清照片脸部贴图、和平散步NPC，拥有模组专属栏中的独立刷怪蛋。当前共十项物品。[本轮验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SUN_DOG_VALIDATION.md)。
 
 ![实机截图](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/sun-dog-1.10.7.png)
+
+## 1.11.0 更新
+
+五条与宿傩三段近战，动作接触帧与伤害同步，短硬直、防连续控制、轻重击退与收势后接术式；宿傩收势后继续追击。新增第二位照片NPC【孙狗的奴隶】和独立刷怪蛋，默认拴绳跟随，近距离每8秒以20%概率踢一脚、不扣血。当前专属创造栏十一项。
+
+[实机近战预览](https://github.com/Zeek114514/jujutsu-domains-forge/releases/download/v1.11.0/npc-melee-1.11.0.mp4) · [验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/NPC_MELEE_WEIGHT_VALIDATION.md)
+
+![照片NPC实机](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/sun-dog-servant-1.11.0.png)

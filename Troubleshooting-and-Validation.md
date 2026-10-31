@@ -1,4 +1,10 @@
-## 1.10.7当前验证
+## 1.11.0当前验证
+
+2257项规则检查通过。独立无光影客户端：60次近战断言、29项宿傩回归通过，覆盖真实接触帧、连招、短硬直、技能衔接、自动互相攻击、无限突破、领域内移动、破壳与下神龛继续战斗。照片角色与概率拴绳互动另有实机记录。未重测远程多人、实际音频播放和长期群战性能。
+
+[近战记录与视频](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/NPC_MELEE_WEIGHT_VALIDATION.md)
+
+## 1.10.7验证
 
 新增和平照片角色：1671项规则检查通过，独立原版渲染客户端11项检查通过，涵盖真实生成蛋、创造栏、血量、持久性、NBT、客户端同步和高清贴图。未重测远程多人或该角色的光影组合。[记录与截图](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SUN_DOG_VALIDATION.md)。
 

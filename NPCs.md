@@ -1,4 +1,4 @@
-# 角色、战斗与反转术式 · 1.10.7
+# 角色、战斗与反转术式 · 1.11.0
 
 本版使用用户提供的六张64×64皮肤及原版玩家模型，保留正确的经典/纤细手臂和外层，不使用已撤回的自制立体发型。
 
@@ -87,7 +87,7 @@ NPC伤害只结算敌方怪物/敌方阵营角色及自爆时施术者反噬，�
 
 ## 获取与物品变身
 
-【咒术领域】创造栏现有八种生成蛋、眼罩和宿傩手指，共十个物品。可直接生成任意形态：
+【咒术领域】创造栏现有九种生成蛋、眼罩和宿傩手指，共十一个物品。可直接生成任意形态：
 
 ```mcfunction
 /give @s unlimitedvoid:student_gojo_spawn_egg
@@ -109,7 +109,7 @@ NPC伤害只结算敌方怪物/敌方阵营角色及自爆时施术者反噬，�
 
 NPC与玩家共用最多8个正在运行的术式，达到上限时等待空位；觉醒首发待发状态会保留。目标扫描、每tick伤害处理和每次命中数量均有上限；不强制加载区块。角色卸载会中断非爆炸阶段术式，施法本身不跨服务端重启保存。
 
-无下限通道为协议7，领域通道协议14，服务端与客户端均须更新1.10.7。旧玩家施法仍保留原来的按键、冷却、音效和伤害逻辑。
+无下限通道为协议8，领域通道协议14，服务端与客户端均须更新1.11.0。旧玩家施法仍保留原来的按键、冷却、音效和伤害逻辑。
 
 ## 资源与验证
 
@@ -128,3 +128,17 @@ NPC与玩家共用最多8个正在运行的术式，达到上限时等待空位�
 ```
 
 [实机验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SUN_DOG_VALIDATION.md)。
+
+## 1.11.0 近战与照片角色互动
+
+五条左右苍拳接收尾，进阶形态用赫拳收尾；宿傩拳击接斩击。伤害与接触动作共用时序，命中后短硬直并有防连续控制间隔，收势后才接普通术式。
+
+新增【孙狗的奴隶】：100生命、用户指定黑色橙字上衣与最新真人脸贴图。独立生成蛋：
+
+```mcfunction
+/give @p unlimitedvoid:sun_dog_servant_spawn_egg
+```
+
+无辜的孙狗靠近3格内会自动建立原版拴绳绑定，默认跟随；近距离每8秒判定一次，20%概率走到身后踢一脚，不扣血，踢完继续跟随。不抢其他持绳者。
+
+[近战验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/NPC_MELEE_WEIGHT_VALIDATION.md) · [照片NPC与最新脸部](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SUN_DOG_SERVANT_VALIDATION.md) · [互动验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/SUN_DOG_PRANK_VALIDATION.md)
