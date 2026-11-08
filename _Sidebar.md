@@ -2,6 +2,8 @@
 
 - [首页](Home)
 - [安装与快速开始](Installation)
+- [特级咒具与三形态游云](Cursed-Tools)
+- [角色管理与生存成长](Gameplay-and-Progression)
 - [无量空处](Unlimited-Void)
 - [伏魔御厨子](Malevolent-Shrine)
 - [角色、变身与战斗](NPCs)
