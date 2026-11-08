@@ -2,10 +2,10 @@
 
 Minecraft Java1.20.1，Forge47.4.10或更高47.x，64位Java17。
 
-1. 打开 [v1.12.0发布页](https://github.com/Zeek114514/jujutsu-domains-forge/releases/tag/v1.12.0)。
-2. 下载`unlimited-void-1.20.1-1.12.0.jar`放进当前游戏实例的`mods`。
+1. 打开 [v1.12.1发布页](https://github.com/Zeek114514/jujutsu-domains-forge/releases/tag/v1.12.1)。
+2. 下载`unlimited-void-1.20.1-1.12.1.jar`放进当前游戏实例的`mods`。
 3. 升级时移走旧版同模组，避免重复加载，随后重启。
-4. 多人客户端和服务端都必须使用1.12.0，领域协议14、无下限协议9与旧版不同。
+4. 多人客户端和服务端都必须使用1.12.1，领域协议14、无下限协议9与旧版不同。
 
 U展开/解除领域、J切换、K重置熔断。H施放灶·开、O重置其10秒独立冷却。自己的御厨子成型并积满粉尘后，火矢在领域内命中可强化引爆。伤害和配置见[灶·开](Fuga)。
 
@@ -23,4 +23,4 @@ Z施放苍（可按住蓄力）、X施放赫、C施放虚式·茈，K同时重�
 
 按P查看成长；生存玩家先持眼罩或手指潜行右键选择路线。咒具右键模式见[特级咒具](Cursed-Tools)。
 
-1.12.0 JAR SHA-256：`ee7b3e259c14d437a7ba13039d69ab7af45bb573323639a1a8adf366e964c2ed`。完整附件校验值见发布页SHA256SUMS.txt。
+1.12.1 JAR SHA-256：`cdb4eed8e34495fdc277209f7e23d9b1368cafc25af2050614940c40c9113d4c`。完整附件校验值见发布页SHA256SUMS.txt。

@@ -6,7 +6,7 @@
 .\gradlew.bat --no-daemon build
 ```
 
-产物为`build/libs/unlimited-void-1.20.1-1.12.0.jar`。当前构建运行14278项规则检查，不启动游戏。显式实机测试与这些规则检查分开记录。
+产物为`build/libs/unlimited-void-1.20.1-1.12.1.jar`。当前构建运行14278项规则检查，不启动游戏。显式实机测试与这些规则检查分开记录。
 
 显式实机测试使用`-PvisualTest=true jar`构建专用测试包，再运行`tools/run_fuga_qa.py`，见[QA工具说明](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/tools/visualTest/README.md)。它使用独立身份、新目录和全新存档；普通包不含测试入口。不能把测试包当正式模组发布。
 
@@ -37,3 +37,5 @@ Z施放苍（可按住蓄力）、X施放赫、C施放虚式·茈，K同时重�
 1.12.0增加`validateNpcAttackMotion`（586项，正常构建总2257项）与独立`npcweight`套件；60次近战断言、29项宿傩回归通过。`sundogservant`验证新照片角色，`sundogprank`验证原版拴绳、跟随和概率踢击。实机与纯规则检查分开记录。
 
 1.12最终复验包含44项咒具/三形态测试、主端39/远端4项双客户端检查及65秒群战。[发布验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/RELEASE_1_12_VALIDATION.md)。咒具资产生成器为tools/create_cursed_tool_assets.py（Pillow）；已提交生成结果，普通构建无需Python。
+
+1.12.1只热修双刀第一人称绘制，复验44项咒具检查及静止/挥击/左手视角，没有把1.12.0群战或光影记录当作重新执行。

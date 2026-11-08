@@ -11,3 +11,7 @@
 ![三形态](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/playful-cloud-forms-1.12.0.png)
 
 [详细规则、取得指令与验证](https://github.com/Zeek114514/jujutsu-domains-forge/blob/main/docs/CURSED_TOOLS.md)
+
+1.12.1修复第一人称双刀的过大尺寸、镜像角度及穿屏手臂；物品栏、第三人称、伤害与三形态规则不变。
+
+![第一人称热修复](https://raw.githubusercontent.com/Zeek114514/jujutsu-domains-forge/main/docs/images/cloud-dual-first-person-1.12.1.png)
